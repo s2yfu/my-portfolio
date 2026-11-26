@@ -1,0 +1,28 @@
+<DOCTYPE !HTML>
+ <meta charset="UTF-8" width="device-width" initial-scale="1.0">
+ <head>
+     <title>Portfolio</title>
+     <link rel="stylesheet" href="style.css">
+     <body>
+        <h1>Portfolio</h1>
+        <h2>computer science student , software developper</h2> 
+        <img src="images/picture.jpg" alt="Portfolio picture" height="200" width="350">
+       <h2>about me </h2>
+       <h3>i am a computer science student , software developer and a designer , i have a background in graphic design , motion and video editing
+        d. i made this portfolio to show my skills , to get hired and get my dream scholarship </h3>
+        <h2>my skills
+        </h2>
+        <ul>
+            <li><a href="https://www.behance.net/gallery/253558431/PORTFOLIO-VIDEO-EDITOR-by-syfu_motion">video editing</a></li>
+            <li><a href="https://www.behance.net/gallery/243837857/brand-identity-design-portfolio">graphic design</a></li>
+            <li><a href="https://github.com/s2yfu">software development</a></li>
+        </ul>
+        <h3>contact me</h3>
+        <ul>
+            <li><a href="https://www.linkedin.com/in/s2yfu/">linkedin</a></li>
+            <li><a href="saifousoltani@gmail.com">email</a></li>
+        </ul>
+     </body>
+   
+
+</DOCTYPE>
